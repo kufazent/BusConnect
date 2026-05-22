@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bus"
+    android:gravity="center"
+    android:padding="20dp"
+    android:orientation="vertical">
+
+    <!-- Карточка -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:padding="24dp"
+        android:elevation="6dp"
+        android:orientation="vertical">
+
+        <!-- Заголовок -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="РЕЙС"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Откуда -->
+        <TextView
+            android:id="@+id/tvFrom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Откуда:"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Куда -->
+        <TextView
+            android:id="@+id/tvTo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Куда:"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Дата -->
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Дата:"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Время -->
+        <TextView
+            android:id="@+id/tvTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Время:"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Цена -->
+        <TextView
+            android:id="@+id/tvPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Цена:"
+            android:textSize="16sp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- КНОПКА КУПИТЬ -->
+        <Button
+            android:id="@+id/btnBuy"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:text="Купить билет"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4A90E2" />
+
+        <!-- НАЗАД -->
+        <TextView
+            android:id="@+id/tvBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Назад"
+            android:textColor="#4A90E2"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

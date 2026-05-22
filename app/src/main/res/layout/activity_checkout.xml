@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bus"
+    android:gravity="center"
+    android:padding="20dp"
+    android:orientation="vertical">
+
+    <!-- Карточка -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:padding="24dp"
+        android:elevation="6dp"
+        android:orientation="vertical">
+
+        <!-- Заголовок -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ОПЛАТА БИЛЕТА"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Место -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Выбор места"
+            android:textStyle="bold"
+            android:layout_marginBottom="5dp"/>
+
+        <Spinner
+            android:id="@+id/spSeat"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"/>
+
+        <!-- Телефон -->
+        <EditText
+            android:id="@+id/etPhone"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:hint="Номер телефона"
+            android:inputType="phone"
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"/>
+
+        <!-- Номер карты -->
+        <EditText
+            android:id="@+id/etCard"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:hint="1234 5678 9012 3456"
+            android:inputType="number"
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"/>
+
+        <!-- Срок -->
+        <EditText
+            android:id="@+id/etExpiry"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:hint="MM/YY"
+            android:inputType="text"
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"/>
+
+        <!-- CVV -->
+        <EditText
+            android:id="@+id/etCvv"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:hint="CVV"
+            android:inputType="numberPassword"
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"/>
+
+        <!-- Кнопка -->
+        <Button
+            android:id="@+id/btnPay"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:text="Оплатить"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#4A90E2"/>
+
+        <!-- Назад -->
+        <TextView
+            android:id="@+id/tvBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Назад"
+            android:textColor="#4A90E2"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

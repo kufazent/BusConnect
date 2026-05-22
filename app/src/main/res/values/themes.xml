@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.BusConnect" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- твоя основная тема -->
+    </style>
+
+    <style name="Theme.BusConnect" parent="Base.Theme.BusConnect" />
+
+    <!-- SPLASH ТЕМА БЕЗ НАДПИСИ -->
+    <style name="Theme.BusConnect.Splash" parent="Theme.SplashScreen">
+
+        <!-- фон -->
+        <item name="windowSplashScreenBackground">@color/white</item>
+
+        <!-- ❌ убираем системную иконку (это и есть “надпись/логотип”) -->
+        <item name="windowSplashScreenAnimatedIcon">@null</item>
+
+        <!-- переход к основной теме -->
+        <item name="postSplashScreenTheme">@style/Theme.BusConnect</item>
+
+    </style>
+
+</resources>
